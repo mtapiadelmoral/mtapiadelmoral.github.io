@@ -20,7 +20,7 @@
       <link>http://localhost:1313/officehours/</link>
       <pubDate>Wed, 08 May 2024 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/officehours/</guid>
-      <description>Schedule and location for Professor Dr von Igelfeld&amp;#39;s office hours.</description>
+      <description>Schedule and location for  office hours.</description>
     </item>
     <item>
       <title>Your Inner Hedgehog</title>
@@ -96,12 +96,12 @@
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/research/</guid>
       <description>&lt;h2 id=&#34;research-interests&#34;&gt;Research Interests&lt;/h2&gt;
-&lt;p&gt;General relativity; more broadly, hyperbolic PDEs, geometric analysis, and Lorentzian geometry.&lt;/p&gt;
+&lt;p&gt;General relativity; more broadly, hyperbolic PDEs, geometric analysis, Lorentzian geometry.&lt;/p&gt;
 &lt;hr&gt;
 &lt;h2 id=&#34;papers&#34;&gt;Papers&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;Gravitational collapse to extremal black holes with $\Lambda &amp;gt; 0$: counterexamples to the third law without charge&lt;br&gt;
-&lt;span style=&#34;display: inline-block; margin-top: 4px; color: #4a4a4a;&#34;&gt;In preparation.&lt;/span&gt;&lt;/li&gt;
+&lt;span style=&#34;display: inline-block; margin-top: 4px; font-family: &#39;Courier New&#39;, Courier, monospace; font-size: 0.92em;&#34;&gt;&lt;a href=&#34;https://arxiv.org/abs/2611.34542&#34;&gt;arXiv:2611.34542&lt;/a&gt;&lt;/span&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;hr&gt;
 &lt;h2 id=&#34;talks&#34;&gt;Talks&lt;/h2&gt;
@@ -116,19 +116,6 @@
 &lt;li&gt;&lt;span class=&#34;talk-date&#34;&gt;Mar 2026&lt;/span&gt;15th &lt;em&gt;OxBridge PDE Conference&lt;/em&gt;, Pembroke College, University of Oxford&lt;/li&gt;
 &lt;li&gt;&lt;span class=&#34;talk-date&#34;&gt;Jan 2025&lt;/span&gt;7th &lt;em&gt;RSME Young Researchers Congress&lt;/em&gt;, session on &lt;em&gt;Geometric Analysis&lt;/em&gt;, UPV/EHU&lt;/li&gt;
 &lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Research</title>
-      <link>http://localhost:1313/research1/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/research1/</guid>
-      <description>&lt;p&gt;My current focus lies in the mathematical modeling and analysis of collective dynamics&amp;hellip; Here you can find a list of preprints&lt;/p&gt;
-&lt;hr&gt;
-&lt;h2 id=&#34;preprints--publications&#34;&gt;Preprints &amp;amp; Publications&lt;/h2&gt;
-&lt;h3 id=&#34;mean-field-limit-of-non-exchangeable-interacting-diffusions-on-co-evolutionary-networks&#34;&gt;&lt;a href=&#34;https://arxiv.org/abs/2606.21556&#34; target=&#34;_blank&#34;&gt;Mean field limit of non-exchangeable interacting diffusions on co-evolutionary networks&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Julián Cabrera-Nyst, David Poyato&lt;/strong&gt; (2026) · &lt;em&gt;arXiv:2606.21556&lt;/em&gt;&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt; Systems in which the network structure and particle states co-evolve in mutual influence are increasingly recognized as essential for modeling complex adaptive systems. However, traditional models of non-exchangeable interacting particle systems frequently assume a fixed network topology, a simplification that fails to capture the dynamical nature of many real-world phenomena. In this paper, we rigorously establish the mean-field limit for systems of non-exchangeable interacting diffusions on co-evolutionary networks. The primary analytical challenge arises from the coupling between the network dynamics and the agents&amp;rsquo; states, which induces non-Markovian dynamics where the system&amp;rsquo;s evolution depends on its entire history.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Teaching</title>
@@ -168,7 +155,7 @@
 &lt;li&gt;&lt;span class=&#34;talk-date&#34;&gt;Oct 2023 – present&lt;/span&gt;&lt;strong&gt;Ph.D. in Applied Mathematics and Theoretical Physics&lt;/strong&gt;&lt;br&gt;
 University of Cambridge&lt;br&gt;
 Supervisors: Claude Warnick, Mihalis Dafermos&lt;/li&gt;
-&lt;li&gt;&lt;span class=&#34;talk-date&#34;&gt;Oct 2022 – Jun 2023&lt;/span&gt;&lt;strong&gt;Master of Advanced Study in Mathematics&lt;/strong&gt;&lt;br&gt;
+&lt;li&gt;&lt;span class=&#34;talk-date&#34;&gt;Oct 2022 – Jun 2023&lt;/span&gt;&lt;strong&gt;MASt in Mathematics (Part III)&lt;/strong&gt;&lt;br&gt;
 University of Cambridge&lt;/li&gt;
 &lt;li&gt;&lt;span class=&#34;talk-date&#34;&gt;Sep 2016 – Jul 2022&lt;/span&gt;&lt;strong&gt;B.Sc. in Mathematics &amp;amp; B.Sc. in Physics&lt;/strong&gt;&lt;br&gt;
 Universidad de Granada&lt;/li&gt;
@@ -176,7 +163,7 @@ Universidad de Granada&lt;/li&gt;
 &lt;hr&gt;
 &lt;h2 id=&#34;visits&#34;&gt;Visits&lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;span class=&#34;talk-date&#34;&gt;Apr 2025, Sep 2023&lt;/span&gt;Princeton University, Department of Mathematics&lt;/li&gt;
+&lt;li&gt;Princeton University, Department of Mathematics: Apr 2025, Sep 2023&lt;/li&gt;
 &lt;li&gt;Shorter visits: Fields Institute (Toronto), May 2025; ESI (Vienna), May 2024&lt;/li&gt;
 &lt;/ul&gt;
 &lt;hr&gt;

@@ -8,7 +8,7 @@ ShowPostMeta: false
 *   <span class="talk-date">Oct 2023 – present</span>**Ph.D. in Applied Mathematics and Theoretical Physics**<br>
     University of Cambridge<br>
     Supervisors: Claude Warnick, Mihalis Dafermos
-*   <span class="talk-date">Oct 2022 – Jun 2023</span>**Master of Advanced Study in Mathematics**<br>
+*   <span class="talk-date">Oct 2022 – Jun 2023</span>**MASt in Mathematics (Part III)**<br>
     University of Cambridge
 *   <span class="talk-date">Sep 2016 – Jul 2022</span>**B.Sc. in Mathematics & B.Sc. in Physics**<br>
     Universidad de Granada
@@ -17,7 +17,7 @@ ShowPostMeta: false
 
 ## Visits
 
-*   <span class="talk-date">Apr 2025, Sep 2023</span>Princeton University, Department of Mathematics
+*   Princeton University, Department of Mathematics: Apr 2025, Sep 2023
 *   Shorter visits: Fields Institute (Toronto), May 2025; ESI (Vienna), May 2024
 
 ---
