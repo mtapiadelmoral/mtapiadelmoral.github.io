@@ -13,7 +13,7 @@ General relativity; more broadly, hyperbolic PDEs, geometric analysis, Lorentzia
 ## Papers
 
 *   Gravitational collapse to extremal black holes with $\Lambda > 0$: counterexamples to the third law without charge<br>
-    <span style="display: inline-block; margin-top: 4px; font-family: 'Courier New', Courier, monospace; font-size: 0.92em;"><a href="https://arxiv.org/abs/2611.34542">arXiv:2611.34542</a></span>
+    <span style="display: inline-block; margin-top: 4px; font-family: 'Courier New', Courier, monospace; font-size: 0.97em;"><a href="https://arxiv.org/abs/2611.34542">arXiv:2611.34542</a></span>
 
 ---
 
